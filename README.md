@@ -4,4 +4,4 @@ This repository contains my step-by-step practical implementation of CCNA networ
 
 ### Project Details
 You can view my full lab project documentation, diagrams, and files here:
-[View CCNA Labs Practical Project](https://bit.ly/CCNA-Labs-Practical-Project-Sekhar-Ruhidas)
+[View CCNA Labs Practical Project](https://drive.google.com/drive/folders/1d3V0I_T79maGbaxCzpZqVu0i5aU6fv_T)
